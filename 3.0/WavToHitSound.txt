@@ -1,0 +1,249 @@
+368     0 CALL    (tkinter\__init__.py line 1968) CallWrapper.__call__ =>  (yourFiles\util.py line 2292) WavToHitSound.make
+369     1 |   CALL    (yourFiles\util.py line 2292) WavToHitSound.make =>  (tkinter\__init__.py line 3143) Entry.get [parent method]
+370     1 |   RETURN  (yourFiles\util.py line 2292) WavToHitSound.make <=  (tkinter\__init__.py line 3145) Entry.get [parent method]
+          |   retval = 'D:/code/adofai/nano_synth/inputs/Hito wa Neko.wav'
+371     1 |   CALL    (yourFiles\util.py line 2292) WavToHitSound.make =>  (<frozen ntpath> line 275) dirname
+          |   p = 'D:/code/adofai/nano_synth/inputs/Hito wa Neko.wav'
+372     1 |   RETURN  (yourFiles\util.py line 2292) WavToHitSound.make <=  (<frozen ntpath> line 277) dirname
+          |   retval = 'D:/code/adofai/nano_synth/inputs'
+373     1 |   CALL    (yourFiles\util.py line 2292) WavToHitSound.make =>  (<frozen ntpath> line 268) basename
+          |   p = 'D:/code/adofai/nano_synth/inputs/Hito wa Neko.wav'
+374     1 |   RETURN  (yourFiles\util.py line 2292) WavToHitSound.make <=  (<frozen ntpath> line 270) basename
+          |   retval = 'Hito wa Neko.wav'
+375     1 |   CALL    (yourFiles\util.py line 2292) WavToHitSound.make =>  (<frozen ntpath> line 257) splitext
+          |   p = 'Hito wa Neko.wav'
+376     1 |   RETURN  (yourFiles\util.py line 2292) WavToHitSound.make <=  (<frozen ntpath> line 262) splitext
+          |   retval = ('Hito wa Neko', '.wav')
+377     1 |   CALL    (yourFiles\util.py line 2292) WavToHitSound.make =>  (<frozen ntpath> line 107) join
+          |   path = 'D:/code/adofai/nano_synth/inputs'
+          |   paths = ('WTHS_Hito wa Neko.wav',)
+378     1 |   RETURN  (yourFiles\util.py line 2292) WavToHitSound.make <=  (<frozen ntpath> line 147) join
+          |   retval = 'D:/code/adofai/nano_synth/inputs\\WTHS_Hito wa Neko.wav'
+379     1 |   CALL    (yourFiles\util.py line 2292) WavToHitSound.make =>  (yourFiles\util.py line 2204) WavToHitSound.extract_dense_vibrations
+          |   input_file = 'D:/code/adofai/nano_synth/inputs/Hito wa Neko.wav'
+          |   min_amplitude = 0.1
+380     2 |   |   CALL    (yourFiles\util.py line 2204) WavToHitSound.extract_dense_vibrations =>  (soundfile.py line 219) read
+          |   |   file = 'D:/code/adofai/nano_synth/inputs/Hito wa Neko.wav'
+          |   |   frames = -1
+          |   |   start = 0
+          |   |   stop = None
+          |   |   dtype = 'float64'
+          |   |   always_2d = False
+          |   |   fill_value = None
+          |   |   out = None
+          |   |   samplerate = None
+          |   |   channels = None
+          |   |   format = None
+          |   |   subtype = None
+          |   |   endian = None
+          |   |   closefd = True
+381     2 |   |   RETURN  (yourFiles\util.py line 2204) WavToHitSound.extract_dense_vibrations <=  (soundfile.py line 309) read
+          |   |   retval = (np.ndarray(shape=(6007135, 2), dtype=float64) [np.float64(0.0), np.float64(-1.1920928955078125e-07), np.float64(0.0), np.float64(0.0), np.float64(0.0), ...], 44100)
+382     2 |   |   CALL    (yourFiles\util.py line 2204) WavToHitSound.extract_dense_vibrations =>  (numpy\_core\_methods.py line 119) _mean
+          |   |   a = np.ndarray(shape=(6007135, 2), dtype=float64) [np.float64(0.0), np.float64(-1.1920928955078125e-07), np.float64(0.0), np.float64(0.0), np.float64(0.0), ...]
+          |   |   axis = 1
+          |   |   dtype = None
+          |   |   out = None
+          |   |   keepdims = False
+          |   |   where = True
+383     2 |   |   RETURN  (yourFiles\util.py line 2204) WavToHitSound.extract_dense_vibrations <=  (numpy\_core\_methods.py line 151) _mean
+          |   |   retval = np.ndarray(shape=(6007135,), dtype=float64) [np.float64(-5.960464477539063e-08), np.float64(0.0), np.float64(0.0), np.float64(5.960464477539063e-08), np.float64(1.1920928955078125e-07), ...]
+384     2 |   |   CALL    (yourFiles\util.py line 2204) WavToHitSound.extract_dense_vibrations =>  (numpy\_core\multiarray.py line 363) where
+          |   |   condition = np.ndarray(shape=(6007135,), dtype=bool) [np.False_, np.False_, np.False_, np.False_, np.False_, ...]
+          |   |   x = None
+          |   |   y = None
+385     2 |   |   RETURN  (yourFiles\util.py line 2204) WavToHitSound.extract_dense_vibrations <=  (numpy\_core\multiarray.py line 436) where
+          |   |   retval = (np.ndarray(shape=(6007135,), dtype=bool) [np.False_, np.False_, np.False_, np.False_, np.False_, ...], None, None)
+386     1 |   RETURN  (yourFiles\util.py line 2292) WavToHitSound.make <=  (yourFiles\util.py line 2204) WavToHitSound.extract_dense_vibrations
+          |   retval = ((np.ndarray(shape=(2654404,), dtype=float64) [np.f..., 44100)
+387     1 |   CALL    (yourFiles\util.py line 2292) WavToHitSound.make =>  (yourFiles\util.py line 2243) WavToHitSound.generate_high_fidelity_audio
+          |   vibration_data = (np.ndarray(shape=(2654404,), dtype=float64) [np.float64(0.9348979591836735), np.float64(0.9349206349206349), np.float64(0.9349433106575964), np.float64(0.9394784580498866), np.float64(0.9395011337868...
+          |   kick_sound_file = 'hit.wav'
+          |   output_file = 'D:/code/adofai/nano_synth/inputs\\WTHS_Hito wa Neko.wav'
+          |   output_sample_rate = 44100
+          |   normalize = True
+          |   volume_scale = 5
+388     2 |   |   CALL    (yourFiles\util.py line 2243) WavToHitSound.generate_high_fidelity_audio =>  (soundfile.py line 219) read
+          |   |   file = 'hit.wav'
+          |   |   frames = -1
+          |   |   start = 0
+          |   |   stop = None
+          |   |   dtype = 'float64'
+          |   |   always_2d = False
+          |   |   fill_value = None
+          |   |   out = None
+          |   |   samplerate = None
+          |   |   channels = None
+          |   |   format = None
+          |   |   subtype = None
+          |   |   endian = None
+          |   |   closefd = True
+389     2 |   |   RETURN  (yourFiles\util.py line 2243) WavToHitSound.generate_high_fidelity_audio <=  (soundfile.py line 309) read
+          |   |   retval = (np.ndarray(shape=(11101, 2), dtype=float64) [np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), ...], 48000)
+390     2 |   |   CALL    (yourFiles\util.py line 2243) WavToHitSound.generate_high_fidelity_audio =>  (numpy\_core\_methods.py line 119) _mean
+          |   |   a = np.ndarray(shape=(11101, 2), dtype=float64) [np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), ...]
+          |   |   axis = 1
+          |   |   dtype = None
+          |   |   out = None
+          |   |   keepdims = False
+          |   |   where = True
+391     2 |   |   RETURN  (yourFiles\util.py line 2243) WavToHitSound.generate_high_fidelity_audio <=  (numpy\_core\_methods.py line 151) _mean
+          |   |   retval = np.ndarray(shape=(11101,), dtype=float64) [np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), ...]
+392     2 |   |   CALL    (yourFiles\util.py line 2243) WavToHitSound.generate_high_fidelity_audio =>  (yourFiles\util.py line 2215) WavToHitSound.resample_audio
+          |   |   data = np.ndarray(shape=(11101,), dtype=float64) [np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), ...]
+          |   |   original_rate = 48000
+          |   |   target_rate = 44100
+393     3 |   |   |   CALL    (yourFiles\util.py line 2215) WavToHitSound.resample_audio =>  (scipy\signal\_signaltools.py line 3340) resample
+          |   |   |   x = np.ndarray(shape=(11101,), dtype=float64) [np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), ...]
+          |   |   |   num = 10199
+          |   |   |   t = None
+          |   |   |   axis = 0
+          |   |   |   window = None
+          |   |   |   domain = 'time'
+394     3 |   |   |   RETURN  (yourFiles\util.py line 2215) WavToHitSound.resample_audio <=  (scipy\signal\_signaltools.py line 3541) resample
+          |   |   |   retval = np.ndarray(shape=(10199,), dtype=float64) [np.float64(-2.4500111516449282e-05), np.float64(2.5661741339295175e-05), np.float64(-2.691244542723592e-05), np.float64(2.8262526491861716e-05), np.float64(-2.9723929715121946e-05), ...]
+395     2 |   |   RETURN  (yourFiles\util.py line 2243) WavToHitSound.generate_high_fidelity_audio <=  (yourFiles\util.py line 2215) WavToHitSound.resample_audio
+          |   |   retval = np.ndarray(shape=(10199,), dtype=float64) [np.float64(-2.4500111516449282e-05), np.float64(2.5661741339295175e-05), np.float64(-2.691244542723592e-05), np.float64(2.8262526491861716e-05), np.float64(-2.9723929715121946e-05), ...]
+396     2 |   |   CALL    (yourFiles\util.py line 2243) WavToHitSound.generate_high_fidelity_audio =>  (numpy\_core\fromnumeric.py line 3075) _max_dispatcher
+          |   |   a = np.ndarray(shape=(2654404,), dtype=float64) [np.float64(0.9348979591836735), np.float64(0.9349206349206349), np.float64(0.9349433106575964), np.float64(0.9394784580498866), np.float64(0.9395011337868481), ...]
+          |   |   axis = None
+          |   |   out = None
+          |   |   keepdims = None
+          |   |   initial = None
+          |   |   where = None
+397     2 |   |   RETURN  (yourFiles\util.py line 2243) WavToHitSound.generate_high_fidelity_audio <=  (numpy\_core\fromnumeric.py line 3077) _max_dispatcher
+          |   |   retval = (np.ndarray(shape=(2654404,), dtype=float64) [np.float64(0.9348979591836735), np.float64(0.9349206349206349), np.float64(0.9349433106575964), np.float64(0.9394784580498866), np.float64(0.9395011337868...
+398     2 |   |   CALL    (yourFiles\util.py line 2243) WavToHitSound.generate_high_fidelity_audio =>  (numpy\_core\fromnumeric.py line 3080) max
+          |   |   a = np.ndarray(shape=(2654404,), dtype=float64) [np.float64(0.9348979591836735), np.float64(0.9349206349206349), np.float64(0.9349433106575964), np.float64(0.9394784580498866), np.float64(0.9395011337868481), ...]
+          |   |   axis = None
+          |   |   out = None
+          |   |   keepdims = <no value>
+          |   |   initial = <no value>
+          |   |   where = <no value>
+399     2 |   |   RETURN  (yourFiles\util.py line 2243) WavToHitSound.generate_high_fidelity_audio <=  (numpy\_core\fromnumeric.py line 3199) max
+          |   |   retval = float64(132.99512471655328)
+(卡住很久)
+400     2 |   |   CALL    (yourFiles\util.py line 2243) WavToHitSound.generate_high_fidelity_audio =>  (numpy\_core\fromnumeric.py line 3075) _max_dispatcher
+          |   |   a = np.ndarray(shape=(5875284,), dtype=float32) [np.float32(0.0), np.float32(0.0), np.float32(0.0), np.float32(0.0), np.float32(0.0), ...]
+          |   |   axis = None
+          |   |   out = None
+          |   |   keepdims = None
+          |   |   initial = None
+          |   |   where = None
+401     2 |   |   RETURN  (yourFiles\util.py line 2243) WavToHitSound.generate_high_fidelity_audio <=  (numpy\_core\fromnumeric.py line 3077) _max_dispatcher
+          |   |   retval = (np.ndarray(shape=(5875284,), dtype=float32) [np.float32(0.0), np.float32(0.0), np.float32(0.0), np.float32(0.0), np.float32(0.0), ...], None)
+402     2 |   |   CALL    (yourFiles\util.py line 2243) WavToHitSound.generate_high_fidelity_audio =>  (numpy\_core\fromnumeric.py line 3080) max
+          |   |   a = np.ndarray(shape=(5875284,), dtype=float32) [np.float32(0.0), np.float32(0.0), np.float32(0.0), np.float32(0.0), np.float32(0.0), ...]
+          |   |   axis = None
+          |   |   out = None
+          |   |   keepdims = <no value>
+          |   |   initial = <no value>
+          |   |   where = <no value>
+403     2 |   |   RETURN  (yourFiles\util.py line 2243) WavToHitSound.generate_high_fidelity_audio <=  (numpy\_core\fromnumeric.py line 3199) max
+          |   |   retval = float32(753.9081420898438)
+404     2 |   |   CALL    (yourFiles\util.py line 2243) WavToHitSound.generate_high_fidelity_audio =>  (soundfile.py line 312) write
+          |   |   file = 'D:/code/adofai/nano_synth/inputs\\WTHS_Hito wa Neko.wav'
+          |   |   data = np.ndarray(shape=(5875284,), dtype=float32) [np.float32(0.0), np.float32(0.0), np.float32(0.0), np.float32(0.0), np.float32(0.0), ...]
+          |   |   samplerate = 44100
+          |   |   subtype = None
+          |   |   endian = None
+          |   |   format = None
+          |   |   closefd = True
+          |   |   compression_level = None
+          |   |   bitrate_mode = None
+405     2 |   |   RETURN  (yourFiles\util.py line 2243) WavToHitSound.generate_high_fidelity_audio <=  (soundfile.py line 363) write
+406     1 |   RETURN  (yourFiles\util.py line 2292) WavToHitSound.make <=  (yourFiles\util.py line 2243) WavToHitSound.generate_high_fidelity_audio
+          |   retval = True
+407     1 |   CALL    (yourFiles\util.py line 2292) WavToHitSound.make =>  (soundfile.py line 219) read
+          |   file = 'D:/code/adofai/nano_synth/inputs\\WTHS_Hito wa Neko.wav'
+          |   frames = -1
+          |   start = 0
+          |   stop = None
+          |   dtype = 'float64'
+          |   always_2d = False
+          |   fill_value = None
+          |   out = None
+          |   samplerate = None
+          |   channels = None
+          |   format = None
+          |   subtype = None
+          |   endian = None
+          |   closefd = True
+408     1 |   RETURN  (yourFiles\util.py line 2292) WavToHitSound.make <=  (soundfile.py line 309) read
+          |   retval = (np.ndarray(shape=(5875284,), dtype=float64) [np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), ...], 44100)
+409     1 |   CALL    (yourFiles\util.py line 2292) WavToHitSound.make =>  (yourFiles\util.py line 2219) WavToHitSound.apply_eq
+          |   audio = np.ndarray(shape=(5875284,), dtype=float64) [np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), ...]
+          |   sample_rate = 44100
+          |   low_gain = 1
+          |   high_gain = 32
+410     2 |   |   CALL    (yourFiles\util.py line 2219) WavToHitSound.apply_eq =>  (scipy\signal\_filter_design.py line 3124) butter
+          |   |   N = 5
+          |   |   Wn = 0.009070294784580499
+          |   |   btype = 'low'
+          |   |   analog = False
+          |   |   output = 'ba'
+          |   |   fs = None
+411     2 |   |   RETURN  (yourFiles\util.py line 2219) WavToHitSound.apply_eq <=  (scipy\signal\_filter_design.py line 3245) butter
+          |   |   retval = (np.ndarray(shape=(6,), dtype=float64) [np.float64(5.608269132676236e-10), np.float64(2.804134566338118e-09), np.float64(5.608269132676236e-09), np.float64(5.608269132676236e-09), np.float64(2.8041345...
+412     2 |   |   CALL    (yourFiles\util.py line 2219) WavToHitSound.apply_eq =>  (scipy\signal\_signaltools.py line 1980) lfilter
+          |   |   b = np.ndarray(shape=(6,), dtype=float64) [np.float64(5.608269132676236e-10), np.float64(2.804134566338118e-09), np.float64(5.608269132676236e-09), np.float64(5.608269132676236e-09), np.float64(2.804134566338118e-09), ...]
+          |   |   a = np.ndarray(shape=(6,), dtype=float64) [np.float64(1.0), np.float64(-4.907788598223563), np.float64(9.635391566320887), np.float64(-9.459323275667748), np.float64(4.643628328093912), ...]
+          |   |   x = np.ndarray(shape=(5875284,), dtype=float64) [np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), ...]
+          |   |   axis = -1
+          |   |   zi = None
+413     2 |   |   RETURN  (yourFiles\util.py line 2219) WavToHitSound.apply_eq <=  (scipy\signal\_signaltools.py line 2175) lfilter
+          |   |   retval = np.ndarray(shape=(5875284,), dtype=float64) [np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), ...]
+414     2 |   |   CALL    (yourFiles\util.py line 2219) WavToHitSound.apply_eq =>  (scipy\signal\_filter_design.py line 3124) butter
+          |   |   N = 5
+          |   |   Wn = 0.09070294784580499
+          |   |   btype = 'high'
+          |   |   analog = False
+          |   |   output = 'ba'
+          |   |   fs = None
+415     2 |   |   RETURN  (yourFiles\util.py line 2219) WavToHitSound.apply_eq <=  (scipy\signal\_filter_design.py line 3245) butter
+          |   |   retval = (np.ndarray(shape=(6,), dtype=float64) [np.float64(0.6293909994406884), np.float64(-3.146954997203442), np.float64(6.293909994406884), np.float64(-6.293909994406884), np.float64(3.146954997203442), .....
+416     2 |   |   CALL    (yourFiles\util.py line 2219) WavToHitSound.apply_eq =>  (scipy\signal\_signaltools.py line 1980) lfilter
+          |   |   b = np.ndarray(shape=(6,), dtype=float64) [np.float64(0.6293909994406884), np.float64(-3.146954997203442), np.float64(6.293909994406884), np.float64(-6.293909994406884), np.float64(3.146954997203442), ...]
+          |   |   a = np.ndarray(shape=(6,), dtype=float64) [np.float64(1.0), np.float64(-4.078764934165118), np.float64(6.725270841446572), np.float64(-5.594746368180419), np.float64(2.345596809594407), ...]
+          |   |   x = np.ndarray(shape=(5875284,), dtype=float64) [np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), ...]
+          |   |   axis = -1
+          |   |   zi = None
+417     2 |   |   RETURN  (yourFiles\util.py line 2219) WavToHitSound.apply_eq <=  (scipy\signal\_signaltools.py line 2175) lfilter
+          |   |   retval = np.ndarray(shape=(5875284,), dtype=float64) [np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), ...]
+418     1 |   RETURN  (yourFiles\util.py line 2292) WavToHitSound.make <=  (yourFiles\util.py line 2219) WavToHitSound.apply_eq
+          |   retval = np.ndarray(shape=(5875284,), dtype=float64) [np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), ...]
+419     1 |   CALL    (yourFiles\util.py line 2292) WavToHitSound.make =>  (<frozen ntpath> line 275) dirname
+          |   p = 'D:/code/adofai/nano_synth/inputs/Hito wa Neko.wav'
+420     1 |   RETURN  (yourFiles\util.py line 2292) WavToHitSound.make <=  (<frozen ntpath> line 277) dirname
+          |   retval = 'D:/code/adofai/nano_synth/inputs'
+421     1 |   CALL    (yourFiles\util.py line 2292) WavToHitSound.make =>  (<frozen ntpath> line 268) basename
+          |   p = 'D:/code/adofai/nano_synth/inputs/Hito wa Neko.wav'
+422     1 |   RETURN  (yourFiles\util.py line 2292) WavToHitSound.make <=  (<frozen ntpath> line 270) basename
+          |   retval = 'Hito wa Neko.wav'
+423     1 |   CALL    (yourFiles\util.py line 2292) WavToHitSound.make =>  (<frozen ntpath> line 257) splitext
+          |   p = 'Hito wa Neko.wav'
+424     1 |   RETURN  (yourFiles\util.py line 2292) WavToHitSound.make <=  (<frozen ntpath> line 262) splitext
+          |   retval = ('Hito wa Neko', '.wav')
+425     1 |   CALL    (yourFiles\util.py line 2292) WavToHitSound.make =>  (<frozen ntpath> line 107) join
+          |   path = 'D:/code/adofai/nano_synth/inputs'
+          |   paths = ('WTHS_Hito wa Neko_EQ.wav',)
+426     1 |   RETURN  (yourFiles\util.py line 2292) WavToHitSound.make <=  (<frozen ntpath> line 147) join
+          |   retval = 'D:/code/adofai/nano_synth/inputs\\WTHS_Hito wa Neko_EQ.wav'
+427     1 |   CALL    (yourFiles\util.py line 2292) WavToHitSound.make =>  (soundfile.py line 312) write
+          |   file = 'D:/code/adofai/nano_synth/inputs\\WTHS_Hito wa Neko_EQ.wav'
+          |   data = np.ndarray(shape=(5875284,), dtype=float64) [np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), ...]
+          |   samplerate = 44100
+          |   subtype = None
+          |   endian = None
+          |   format = None
+          |   closefd = True
+          |   compression_level = None
+          |   bitrate_mode = None
+428     1 |   RETURN  (yourFiles\util.py line 2292) WavToHitSound.make <=  (soundfile.py line 363) write
+429     1 |   CALL    (yourFiles\util.py line 2292) WavToHitSound.make =>  (tkinter\__init__.py line 643) BooleanVar.get [parent method]
+430     1 |   RETURN  (yourFiles\util.py line 2292) WavToHitSound.make <=  (tkinter\__init__.py line 646) BooleanVar.get [parent method]
+          |   retval = False
+431     1 |   CALL    (yourFiles\util.py line 2292) WavToHitSound.make =>  (tkinter\messagebox.py line 86) showinfo
+          |   title = '保存成功'
+          |   message = '音频已保存为:\nD:/code/adofai/nano_synth/inputs\\WTHS_Hito wa Neko_EQ.wav'
+          |   options = {}
