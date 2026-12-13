@@ -1,6 +1,8 @@
 # PTA Reverse
 
-对`PTA工具箱`的逆向分析,包含密钥验证破解与算法分析,但未具体分析密钥算法.
+对`PTA工具箱`的逆向分析,包含密钥验证破解与算法分析,~~但未具体分析密钥算法~~.
+
+现在分析了,见[blog](https://redleaf1221.github.io/2026/12/12/Projects/PTA%E5%B7%A5%E5%85%B7%E7%AE%B1%E9%80%86%E5%90%91-Cython%E4%B8%8Etracing/).
 
 重度LLM辅助.
 
